@@ -1,6 +1,6 @@
 # Hi, I'm William 👋
 
-I build things for the web. I'm the co-founder and CEO of [Nextform Studios](https://www.nextformstudios.dev/), a two-person software studio in Kuala Lumpur that makes websites, business systems and apps for Malaysian businesses.
+I build things for the web.
 
 Most of my own projects start with "wouldn't it be cool if…"
 
