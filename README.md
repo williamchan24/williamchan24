@@ -9,7 +9,7 @@ Most of my own projects start with "wouldn't it be cool if…"
 - 🍜 **[Makan Picker](https://williamchan24.github.io/makan-picker/)**: can't decide where to eat? Spin the wheel.
 - 🧾 **[SplitBill](https://williamchan24.github.io/split-bill/)**: scan a receipt, split it fairly and settle up in the fewest payments.
 - 🌆 **[KL Now](https://williamchan24.github.io/kl-now/)**: live weather and air quality for KL and Melbourne, under a sky that matches the real one.
-- 🏸 **[Shuttle Score](https://github.com/williamchan24/shuttle-score)**: a badminton scoreboard for your phone, because I kept forgetting the score.
+- 🏸 **[Shuttle Score](https://williamchan24.github.io/shuttle-score/)**: a badminton scoreboard for your phone, because I kept forgetting the score.
 - 🔤 **[Hangman](https://williamchan24.github.io/hangman/)**: a word game with Malaysian food, places, coding and sports.
 - 📡 **[Uptime Monitor](https://williamchan24.github.io/uptime-monitor/)**: a status page for my sites that runs entirely on GitHub.
 
